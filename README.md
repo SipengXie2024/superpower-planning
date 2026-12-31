@@ -15,9 +15,8 @@ Then restart Claude Code.
 
 1. **Keep task progress in the task note** — goal, constraints, what is done, what is next; compaction carries it forward
 2. **Keep what was learned in `.planning/findings.md`** — dated entries for discoveries, decisions, dead ends, root causes and measurements
-3. **Review the spec** — refine a design doc through questions before implementation
-4. **Implement and debug with discipline** — test-first, root cause before fix, profile before optimizing
-5. **Stash, archive, and recover context** — pause unfinished work, archive completed work, and catch up after a gap
+3. **Implement and debug with discipline** — test-first, root cause before fix, profile before optimizing
+4. **Stash, archive, and recover context** — pause unfinished work, archive completed work, and catch up after a gap
 
 `.planning/` in your project root contains:
 
@@ -27,14 +26,12 @@ Then restart Claude Code.
 
 Plans the user reviews before work starts go through `/html-plan` (when installed) or Claude Code's plan mode.
 
-## Skills (10)
+## Skills (8)
 
 | Skill | Description |
 |-------|-------------|
 | **planning-foundation** | Says where task state goes: progress in the task note, lasting facts in `.planning/findings.md`. |
-| **spec-interview** | Refines design docs through systematic deep questioning. |
 | **domain-glossary** | Maintains the project's shared vocabulary (ubiquitous language) in a repo-root `CONTEXT.md`: one canonical term per concept, synonyms banned. |
-| **wait-what** | User-invoked repair (`/wait-what`): re-pitch the last message with more context, in controlled plain language, using `CONTEXT.md` terms. |
 | **tdd** | Test-driven development: write tests before implementation. |
 | **debugging** | Root-cause analysis before proposing fixes. |
 | **perf-optimization** | Profiles first, fixes the largest measured bottleneck, then re-profiles. |

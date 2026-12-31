@@ -1,6 +1,6 @@
 ---
 name: domain-glossary
-description: Build and maintain the project's shared vocabulary (ubiquitous language) in a repo-root CONTEXT.md. Use when pinning down terminology, when the same concept keeps getting different names, when a term is ambiguous or overloaded, or when brainstorming/spec-interview resolves a new domain term. 中文触发：定术语、统一叫法、术语表。
+description: Build and maintain the project's shared vocabulary (ubiquitous language) in a repo-root CONTEXT.md. Use when pinning down terminology, when the same concept keeps getting different names, when a term is ambiguous or overloaded, or when design discussions resolve a new domain term. 中文触发：定术语、统一叫法、术语表。
 ---
 
 # Domain Glossary

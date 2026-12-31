@@ -80,7 +80,7 @@ python3 -c "import json; json.load(open('$PLUGIN_ROOT/.claude-plugin/marketplace
 
 echo "== 7. skill + command presence =="
 for name in archiving debugging domain-glossary perf-optimization \
-            planning-foundation releasing spec-interview stashing tdd wait-what; do
+            planning-foundation releasing stashing tdd; do
   [[ -f "$PLUGIN_ROOT/skills/$name/SKILL.md" ]] && pass "skills/$name/SKILL.md" || fail "missing skills/$name/SKILL.md"
 done
 for cmd in archive catchup resume-stash stash; do

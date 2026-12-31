@@ -1,6 +1,6 @@
 # superpower-planning: Session Conventions
 
-This plugin keeps what a project learns across sessions in `.planning/findings.md`. Its skills appear in your available-skills list; invoke them with the Skill tool when they match the task (spec-interview to refine a spec, tdd for implementation, debugging for bugs, perf-optimization for speed work, stashing/archiving for lifecycle).
+This plugin keeps what a project learns across sessions in `.planning/findings.md`. Its skills appear in your available-skills list; invoke them with the Skill tool when they match the task (tdd for implementation, debugging for bugs, perf-optimization for speed work, stashing/archiving for lifecycle).
 
 ## Where state lives
 
